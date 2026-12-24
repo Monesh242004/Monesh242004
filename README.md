@@ -208,7 +208,7 @@ Developed a Python application to generate QR codes from URLs and text inputs.
 
 - 📧 **Email:** monesh2004chaudhari@gmail.com
 - 💼 **LinkedIn:** [Monesh Chaudhari](https://www.linkedin.com/in/monesh-chaudhari-4a9732377/)
-- 🐙 **GitHub:** [My GitHub Profile](https://github.com/YOUR_USERNAME)
+- 🐙 **GitHub:** [My GitHub Profile](https://github.com/Monesh242004)
 - 🌐 **Portfolio:** [My Portfolio](YOUR_PORTFOLIO_URL)
 
 ---
