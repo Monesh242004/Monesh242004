@@ -1,10 +1,12 @@
-<div align="center">
+ <div align="center">
 
 # Hi 👋, I'm Monesh Chaudhari
 
-### 📊 Aspiring Data Analyst | Python | SQL | Power BI | Data Visualization
+### 📊 Aspiring Data Analyst | Machine Learning Enthusiast | Python Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Power+BI;Data+Visualization+Enthusiast;Turning+Data+into+Business+Insights" />
+**Turning Data into Insights and Building Intelligent Solutions with Machine Learning**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Machine+Learning+Enthusiast;Python+%7C+SQL+%7C+Power+BI;Exploratory+Data+Analysis;Building+Predictive+ML+Models;Turning+Data+into+Insights" />
 
 </div>
 
@@ -12,164 +14,215 @@
 
 ## 🚀 About Me
 
-I am an aspiring **Data Analyst** passionate about transforming raw data into meaningful business insights.
+Hello! I'm **Monesh Chaudhari**, an aspiring Data Analyst and Machine Learning Enthusiast passionate about exploring data, discovering meaningful patterns, and developing data-driven solutions.
 
-I enjoy working with **Python, SQL, Excel, Power BI, and Data Visualization** to clean, analyze, and visualize data that supports data-driven decision-making.
+I have hands-on experience working with Python, SQL, Excel, Power BI, and Machine Learning concepts through academic and practical projects.
 
-Currently, I am expanding my knowledge in:
+I enjoy analyzing real-world datasets, building interactive dashboards, applying machine learning algorithms, and converting complex data into meaningful business insights.
 
-- 📈 Exploratory Data Analysis (EDA)
-- 📊 Dashboard Development
-- 🧹 Data Cleaning & Transformation
-- 📉 Business Intelligence
-- 📚 Statistics
-- 🐍 Python for Analytics
-- 🗄 SQL for Data Analysis
+🎓 B.Tech in Computer Science and Engineering
+
+📚 Currently pursuing Data Science with Generative AI at Innomatics Research Labs, Pune.
+
+💡 Interested in Data Analytics, Machine Learning, Business Intelligence, and Predictive Modeling.
 
 ---
 
-# 💻 Tech Stack
+## 💻 Technical Skills
 
-### Programming
+### 🐍 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Database
-
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Data Analysis
+### 📊 Data Analysis & Manipulation
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
-### Visualization
+### 🤖 Machine Learning
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-blue?style=for-the-badge)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+### 📈 Data Visualization & Business Intelligence
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4B8BBE?style=for-the-badge)
 
-### Tools
+### 🛠️ Tools & Technologies
 
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-
----
-
-# 📂 Featured Projects
-
-## 🧠 Healthcare Stroke Data Analysis
-
-- Exploratory Data Analysis on Healthcare Stroke Dataset
-- Missing Value Treatment
-- Outlier Detection
-- Statistical Analysis
-- Feature Relationship Analysis
-- Business Insights using Python
-
-**Tech Used**
-
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## 🎬 IMDb Movie Sales Analysis
+## 🧠 Machine Learning Concepts
 
-Interactive Power BI Dashboard for movie revenue analysis.
+I am developing practical knowledge of the following Machine Learning concepts:
 
-### Highlights
-
-- Revenue Analysis
-- Genre Performance
-- Rating Analysis
-- Runtime Analysis
-- Interactive Dashboard
-
-**Tech Used**
-
-`Power BI` `Power Query` `DAX`
-
----
-
-## 🍽 EazyDiner Restaurant Analysis
-
-Web Scraping + Exploratory Data Analysis on restaurant data.
-
-### Highlights
-
-- Restaurant Ratings
-- Cuisine Analysis
-- Price Analysis
-- Customer Preference Analysis
-- Insightful Visualizations
-
-**Tech Used**
-
-`Python` `BeautifulSoup` `Pandas` `Matplotlib`
+- Supervised and Unsupervised Learning
+- Regression and Classification
+- Linear Regression
+- Logistic Regression
+- Decision Trees
+- Random Forest
+- Gradient Boosting
+- K-Nearest Neighbors (KNN)
+- Support Vector Machines (SVM)
+- Feature Engineering and Feature Selection
+- Data Preprocessing and Encoding
+- Train-Test Split and Cross-Validation
+- Hyperparameter Tuning
+- Model Evaluation and Performance Metrics
+- Overfitting and Underfitting
+- Bias-Variance Tradeoff
+- Clustering Techniques
+- Model Deployment using Streamlit
 
 ---
 
-## 📱 QR Code Generator
+## 📂 Featured Projects
 
-A Python application to generate QR codes from URLs and text.
+### 🏏 IPL Player Auction Price Prediction | Machine Learning
 
-**Tech Used**
+An end-to-end Machine Learning project focused on predicting IPL player auction prices using historical player and auction-related information.
 
-`Python` `qrcode`
+**Key Highlights:**
+
+- Performed data preprocessing and exploratory data analysis.
+- Applied feature engineering to prepare relevant player attributes.
+- Developed and compared Machine Learning regression models.
+- Used hyperparameter tuning to improve model performance.
+- Evaluated model predictions using regression evaluation techniques.
+- Built an interactive prediction application using Streamlit.
+
+**Technologies:** `Python` `Pandas` `NumPy` `Scikit-learn` `Machine Learning` `Streamlit`
 
 ---
 
-# 📜 Certifications
+### 🧠 Healthcare Stroke Data Analysis | Exploratory Data Analysis
 
-- Exploratory Data Analysis
+Performed Exploratory Data Analysis on a healthcare stroke dataset to identify patterns and relationships between patient attributes and stroke occurrences.
+
+**Key Highlights:**
+
+- Performed data cleaning and missing value treatment.
+- Identified and analyzed outliers in medical attributes.
+- Conducted univariate, bivariate, and multivariate analysis.
+- Explored relationships between age, BMI, glucose levels, and stroke.
+- Generated meaningful healthcare insights through visualizations.
+
+**Technologies:** `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
+
+---
+
+### 🎬 IMDb Movie Analysis | Power BI
+
+Developed an interactive Power BI dashboard to explore movie industry performance and discover insights from movie-related data.
+
+**Key Highlights:**
+
+- Analyzed movie revenue and genre performance.
+- Explored movie ratings and runtime distribution.
+- Created interactive dashboards and visual reports.
+- Used DAX measures and Power Query for data transformation.
+
+**Technologies:** `Power BI` `Power Query` `DAX` `Excel`
+
+---
+
+### 🍽 EazyDiner Restaurant Analysis | Web Scraping & EDA
+
+Collected and analyzed restaurant information using web scraping and Python-based data analysis.
+
+**Key Highlights:**
+
+- Extracted restaurant information using BeautifulSoup.
+- Analyzed restaurant ratings and cuisine categories.
+- Explored pricing patterns and customer preferences.
+- Created visualizations to identify restaurant trends.
+
+**Technologies:** `Python` `BeautifulSoup` `Pandas` `Matplotlib`
+
+---
+
+### 📱 QR Code Generator | Python
+
+Developed a Python application to generate QR codes from URLs and text inputs.
+
+**Key Highlights:**
+
+- Generated QR codes dynamically.
+- Converted URLs and text into scannable QR codes.
+- Used Python libraries for QR code generation.
+
+**Technologies:** `Python` `qrcode`
+
+---
+
+## 📜 Certifications & Achievements
+
+- Exploratory Data Analysis Certification – Innomatics Research Labs
+- Power BI Certification
 - Python Programming
-- Introduction to Quantum Computing (NPTEL)
-- NationBuilding Case Study Competition (Quiz)
-- NationBuilding Case Study Competition (Presentation)
+- Introduction to Quantum Computing – NPTEL
+- NationBuilding Case Study Competition – Quiz
+- NationBuilding Case Study Competition – Presentation
 
 ---
 
-# 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-
----
-
-# 🌱 Currently Learning
-
-- Advanced SQL
-- Statistics
-- Power BI
-- Data Engineering Fundamentals
-- ETL Pipelines
-- Machine Learning Basics
-
----
-
-# 📫 Connect With Me
-
-📧 Email: **monesh2004chaudhari@gmail.com**
-
-💼 LinkedIn: [https://linkedin.com/in/MONESH-LINKEDIN](https://www.linkedin.com/in/monesh-chaudhari-4a9732377/)
-
-🌐 Portfolio: https://YOUR-PORTFOLIO
-
----
-
-## 💡 Quote
-
-> "Without data, you're just another person with an opinion."
-
----
+## 📊 GitHub Statistics
 
 <div align="center">
 
-### ⭐ If you like my work, consider giving a star to my repositories!
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+
+</div>
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Machine Learning
+- Deep Learning Fundamentals
+- Advanced SQL and Database Management
+- Statistics for Data Science
+- Feature Engineering
+- Model Optimization and Evaluation
+- ETL and Data Engineering Fundamentals
+- Generative AI
+
+---
+
+## 📫 Connect With Me
+
+- 📧 **Email:** monesh2004chaudhari@gmail.com
+- 💼 **LinkedIn:** [Monesh Chaudhari](https://www.linkedin.com/in/monesh-chaudhari-4a9732377/)
+- 🐙 **GitHub:** [My GitHub Profile](https://github.com/YOUR_USERNAME)
+- 🌐 **Portfolio:** [My Portfolio](YOUR_PORTFOLIO_URL)
+
+---
+
+## 💡 My Philosophy
+
+> "Without data, you're just another person with an opinion."
+
+I believe in continuous learning, practical implementation, and using data to solve real-world problems.
+
+<div align="center">
+
+### ⭐ Thanks for visiting my GitHub profile!
+
+**Explore my repositories, check out my projects, and feel free to connect with me!**
 
 </div>
