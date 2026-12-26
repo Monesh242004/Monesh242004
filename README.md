@@ -236,9 +236,11 @@ Projects across Power BI, Python, SQL, Excel, Web Scraping, and Streamlit.
 
 ### 🏏 IPL Player Auction Price Prediction | Machine Learning
 
-An end-to-end Machine Learning project focused on predicting IPL player auction prices using historical player and auction-related information.
+**Objective:** An end-to-end Machine Learning project focused on predicting IPL player auction prices using historical player and auction-related information.
 
-*Key Highlights:*
+**Technical Skills:** `Python` `Pandas` `NumPy` `Scikit-learn` `Machine Learning` `Streamlit`
+
+**Project focus:**
 
 - Performed data preprocessing and exploratory data analysis.
 - Applied feature engineering to prepare relevant player attributes.
@@ -247,7 +249,6 @@ An end-to-end Machine Learning project focused on predicting IPL player auction 
 - Evaluated model predictions using regression evaluation techniques.
 - Built an interactive prediction application using Streamlit.
 
-*Technologies:* Python Pandas NumPy Scikit-learn Machine Learning Streamlit
 
 ---
 
