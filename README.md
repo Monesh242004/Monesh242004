@@ -12,7 +12,7 @@
 &#x20; \<a href="[https://github.com/Monesh242004](https://github.com/Monesh242004)">
 &#x20;   \<img src="[https://img.shields.io/badge/GitHub-Monesh242004-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Monesh242004-181717?style=for-the-badge\&logo=github)" />
 &#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
+&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/https://www.linkedin.com/in/monesh-chaudhari-4a9732377/)">
 &#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
 &#x20; \</a>
 \</p>
