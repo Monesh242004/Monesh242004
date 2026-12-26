@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Monesh Chaudhari
 
-### 📊 Aspiring Data Analyst | Machine Learning Enthusiast | Python Developer
+### 📊 Aspiring Data Analyst | Machine Learning Enthusiast | Python Developer | Data Scientist Enthusiast
 
 **Turning Data into Insights and Building Intelligent Solutions with Machine Learning**
 
@@ -19,7 +19,6 @@
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
 </p>
----
 
 ## 🚀 About Me
 
