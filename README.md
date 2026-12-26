@@ -95,82 +95,162 @@ I am developing practical knowledge of the following Machine Learning concepts:
 
 ---
 
-## 📂 Featured Projects
+# 🚀 My Projects Portfolio
 
-### 🏏 IPL Player Auction Price Prediction | Machine Learning
+Projects across Power BI, Python, SQL, Excel, Web Scraping, and Streamlit.
 
-An end-to-end Machine Learning project focused on predicting IPL player auction prices using historical player and auction-related information.
+## 📊 1. Power BI Projects
 
-**Key Highlights:**
+### 🎬 IMDb Movie Analysis
 
-- Performed data preprocessing and exploratory data analysis.
-- Applied feature engineering to prepare relevant player attributes.
-- Developed and compared Machine Learning regression models.
-- Used hyperparameter tuning to improve model performance.
-- Evaluated model predictions using regression evaluation techniques.
-- Built an interactive prediction application using Streamlit.
+**Objective:** Analyze movie-related data and explore revenue, genre, and movie performance through an interactive dashboard.
 
-**Technologies:** `Python` `Pandas` `NumPy` `Scikit-learn` `Machine Learning` `Streamlit`
+**Technical Skills:** `Power BI` `Power Query` `DAX` `Data Modeling` `KPI Development` `Data Visualization`
+
+**Project focus:**
+- Movie and genre performance analysis.
+- Revenue and other available business metrics.
+- Interactive filters and KPI monitoring.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+
+### 📱 Meta Ad Performance Dashboard
+
+**Objective:** Analyze Meta advertising campaign performance, audience information, budgets, and platform results.
+
+**Technical Skills:** `Power BI` `Power Query` `DAX` `Data Modeling` `Marketing Analytics`
+
+**Project focus:**
+- Campaign performance analysis.
+- Audience and demographic analysis.
+- Budget and platform comparisons.
+- Interactive marketing dashboard.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+
+### 📞 Telecom Churn Analysis
+
+**Objective:** Explore telecom customer data to understand churn patterns and factors associated with customer retention.
+
+**Technical Skills:** `Power BI` `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `EDA`
+
+**Project focus:**
+- Customer churn analysis.
+- Contract and payment-method comparisons.
+- Customer segmentation.
+- Retention-related insights.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+
+### 🏥 Healthcare Stroke Data Analysis
+
+**Objective:** Explore healthcare data to identify patterns and relationships between demographic, lifestyle, and medical variables and stroke occurrence.
+
+**Technical Skills:** `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `EDA` `Statistical Analysis`
+
+**Project focus:**
+- Data cleaning and missing-value analysis.
+- Univariate and bivariate analysis.
+- Correlation analysis.
+- Exploration of age, BMI, glucose levels, and other recorded variables.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+
+### 🛒 Blinkit Business Dashboard Analysis
+
+**Objective:** Analyze Blinkit business data through sales, product categories, outlet performance, and business KPIs.
+
+**Technical Skills:** `Power BI` `Power Query` `DAX` `Data Modeling` `Data Visualization`
+
+**Project focus:**
+- Sales performance analysis.
+- Product category analysis.
+- Outlet-wise performance.
+- KPI monitoring and interactive reporting.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
 
 ---
 
-### 🧠 Healthcare Stroke Data Analysis | Exploratory Data Analysis
+## 🐍 2. Python & Web Scraping Projects
 
-Performed Exploratory Data Analysis on a healthcare stroke dataset to identify patterns and relationships between patient attributes and stroke occurrences.
+### 🍽️ EazyDiner Restaurant Analysis – Web Scraping
 
-**Key Highlights:**
+**Objective:** Collect restaurant information from EazyDiner and analyze restaurant trends and customer-facing attributes in the collected data.
 
-- Performed data cleaning and missing value treatment.
-- Identified and analyzed outliers in medical attributes.
-- Conducted univariate, bivariate, and multivariate analysis.
-- Explored relationships between age, BMI, glucose levels, and stroke.
-- Generated meaningful healthcare insights through visualizations.
+**Technical Skills:** `Python` `BeautifulSoup` `Requests` `Pandas` `NumPy` `Matplotlib` `Seaborn`
 
-**Technologies:** `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
+**Project focus:**
+- Restaurant data collection through web scraping.
+- Data cleaning and preparation.
+- Exploratory data analysis.
+- Analysis of available ratings, cuisines, prices, and locations.
 
----
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
 
-### 🎬 IMDb Movie Analysis | Power BI
+### 🌐 Streamlit Portfolio Project
 
-Developed an interactive Power BI dashboard to explore movie industry performance and discover insights from movie-related data.
+**Objective:** Build an interactive portfolio application to present projects, technical skills, and project information.
 
-**Key Highlights:**
+**Technical Skills:** `Python` `Streamlit` `Application Development`
 
-- Analyzed movie revenue and genre performance.
-- Explored movie ratings and runtime distribution.
-- Created interactive dashboards and visual reports.
-- Used DAX measures and Power Query for data transformation.
-
-**Technologies:** `Power BI` `Power Query` `DAX` `Excel`
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
 
 ---
 
-### 🍽 EazyDiner Restaurant Analysis | Web Scraping & EDA
+## 📑 3. Microsoft Excel Projects
 
-Collected and analyzed restaurant information using web scraping and Python-based data analysis.
+### 🏦 Indian Bank Transaction Analysis
 
-**Key Highlights:**
+**Objective:** Analyze banking transaction data to understand transaction patterns, financial trends, and key performance indicators.
 
-- Extracted restaurant information using BeautifulSoup.
-- Analyzed restaurant ratings and cuisine categories.
-- Explored pricing patterns and customer preferences.
-- Created visualizations to identify restaurant trends.
+**Technical Skills:** `Microsoft Excel` `Data Cleaning` `Excel Formulas` `Pivot Tables` `Data Visualization`
 
-**Technologies:** `Python` `BeautifulSoup` `Pandas` `Matplotlib`
+**Project focus:**
+- Transaction data analysis.
+- Transaction category analysis.
+- Financial trend analysis.
+- Summary reporting and KPI analysis.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
 
 ---
 
-### 📱 QR Code Generator | Python
+## 🗄️ 4. SQL Projects
 
-Developed a Python application to generate QR codes from URLs and text inputs.
+### 🏥 Hospital Operations Analysis
 
-**Key Highlights:**
+**Objective:** Analyze hospital operational data using SQL to explore patient activity and operational trends.
 
-- Generated QR codes dynamically.
-- Converted URLs and text into scannable QR codes.
-- Used Python libraries for QR code generation.
+**Technical Skills:** `SQL` `MySQL` `Joins` `Aggregate Functions` `GROUP BY` `Subqueries`
 
-**Technologies:** `Python` `qrcode`
+**Project focus:**
+- Hospital operations analysis.
+- Patient-related data analysis.
+- Data aggregation and filtering.
+- Business-oriented SQL queries.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+
+---
+
+## 🛒 5. End-to-End Data Analytics Project
+
+### FreshCart – Grocery Order Data Cleaning & Business Analysis
+
+**Objective:** Transform raw grocery order data into an analysis-ready dataset and generate business insights using Python, SQL, and Excel.
+
+**Technical Skills:** `Python` `Pandas` `NumPy` `SQL` `Excel` `Matplotlib` `Seaborn`
+
+**Project focus:**
+- Audited 2,657 raw order records.
+- Cleaned and standardized the dataset.
+- Removed duplicate records and handled missing values.
+- Merged order data with product master data.
+- Calculated revenue, profit, and profit margin.
+- Analyzed category-wise profitability.
+- Evaluated monthly revenue and city-wise cancellations.
+
 
 ---
 
