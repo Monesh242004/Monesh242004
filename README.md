@@ -1,302 +1,221 @@
-from pathlib import Path
+<div align="center">
 
-readme = r'''# 👋 Hi, I'm Monesh Chaudhari
+# Hi 👋, I'm Monesh Chaudhari
 
-### 📊 Aspiring Data Analyst | Power BI Developer | Python | SQL | Excel
+### 📊 Aspiring Data Analyst | Machine Learning Enthusiast | Python Developer
 
-I am passionate about transforming raw data into meaningful business insights through data analytics, visualization, and problem-solving. I enjoy working with datasets, building interactive dashboards, and discovering insights that support data-driven business decisions.
+**Turning Data into Insights and Building Intelligent Solutions with Machine Learning**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Machine+Learning+Enthusiast;Python+%7C+SQL+%7C+Power+BI;Exploratory+Data+Analysis;Building+Predictive+ML+Models;Turning+Data+into+Insights" />
+
+</div>
+
 
 [![GitHub](https://img.shields.io/badge/GitHub-Monesh242004-181717?style=for-the-badge&logo=github)](https://github.com/Monesh242004)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/monesh-chaudhari-4a9732377/)
+---
+
+## 🚀 About Me
+
+Hello! I'm **Monesh Chaudhari**, an aspiring Data Analyst and Machine Learning Enthusiast passionate about exploring data, discovering meaningful patterns, and developing data-driven solutions.
+
+I have hands-on experience working with Python, SQL, Excel, Power BI, and Machine Learning concepts through academic and practical projects.
+
+I enjoy analyzing real-world datasets, building interactive dashboards, applying machine learning algorithms, and converting complex data into meaningful business insights.
+
+🎓 B.Tech in Computer Science and Engineering
+
+📚 Currently pursuing Data Science with Generative AI at Innomatics Research Labs, Pune.
+
+💡 Interested in Data Analytics, Machine Learning, Business Intelligence, and Predictive Modeling.
 
 ---
 
-## 👨‍💻 About Me
+## 💻 Technical Skills
 
-- 🎓 Computer Science and Engineering graduate.
-- 📊 Aspiring Data Analyst interested in Business Intelligence and Data Visualization.
-- 🐍 Working with Python, Pandas, NumPy, and data analysis libraries.
-- 📈 Building interactive dashboards using Power BI.
-- 🗄️ Practicing SQL for data querying, manipulation, and business analysis.
-- 📑 Using Microsoft Excel for data cleaning, analysis, and reporting.
-- 🌐 Exploring Web Scraping and Streamlit application development.
-- 🚀 Building practical projects to strengthen my analytical and technical skills.
-
-💡 My goal is to convert complex datasets into actionable insights and help businesses make better decisions.
-
----
-
-## 🛠️ Technical Skills
-
-### 🐍 Programming & Data Analysis
+### 🐍 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-### 📊 Business Intelligence & Data Visualization
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-
-### 🗄️ Database & Querying
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### 🌐 Web Scraping & Application Development
+### 📊 Data Analysis & Manipulation
 
-![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=for-the-badge)
-![Requests](https://img.shields.io/badge/Requests-2CA5E0?style=for-the-badge)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
-### 💻 Development Tools
+### 🤖 Machine Learning
 
-![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+### 📈 Data Visualization & Business Intelligence
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4B8BBE?style=for-the-badge)
+
+### 🛠️ Tools & Technologies
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-### 📚 Core Concepts
+---
 
-- Data Cleaning & Preprocessing
-- Exploratory Data Analysis (EDA)
-- Data Transformation
-- Data Modeling
-- DAX & KPI Development
-- SQL Joins & Aggregations
-- Business Intelligence
-- Statistical Analysis
-- Data Visualization
-- Web Scraping
-- Business Reporting
+## 🧠 Machine Learning Concepts
+
+I am developing practical knowledge of the following Machine Learning concepts:
+
+- Supervised and Unsupervised Learning
+- Regression and Classification
+- Linear Regression
+- Logistic Regression
+- Decision Trees
+- Random Forest
+- Gradient Boosting
+- K-Nearest Neighbors (KNN)
+- Support Vector Machines (SVM)
+- Feature Engineering and Feature Selection
+- Data Preprocessing and Encoding
+- Train-Test Split and Cross-Validation
+- Hyperparameter Tuning
+- Model Evaluation and Performance Metrics
+- Overfitting and Underfitting
+- Bias-Variance Tradeoff
+- Clustering Techniques
+- Model Deployment using Streamlit
 
 ---
 
-# 🚀 My Projects Portfolio
+## 📂 Featured Projects
 
-Projects across Power BI, Python, SQL, Excel, Web Scraping, and Streamlit.
+### 🏏 IPL Player Auction Price Prediction | Machine Learning
 
-## 📊 1. Power BI Projects
+An end-to-end Machine Learning project focused on predicting IPL player auction prices using historical player and auction-related information.
 
-### 🎬 IMDb Movie Analysis
+**Key Highlights:**
 
-**Objective:** Analyze movie-related data and explore revenue, genre, and movie performance through an interactive dashboard.
+- Performed data preprocessing and exploratory data analysis.
+- Applied feature engineering to prepare relevant player attributes.
+- Developed and compared Machine Learning regression models.
+- Used hyperparameter tuning to improve model performance.
+- Evaluated model predictions using regression evaluation techniques.
+- Built an interactive prediction application using Streamlit.
 
-**Technical Skills:** `Power BI` `Power Query` `DAX` `Data Modeling` `KPI Development` `Data Visualization`
-
-**Project focus:**
-- Movie and genre performance analysis.
-- Revenue and other available business metrics.
-- Interactive filters and KPI monitoring.
-
-🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
-
-### 📱 Meta Ad Performance Dashboard
-
-**Objective:** Analyze Meta advertising campaign performance, audience information, budgets, and platform results.
-
-**Technical Skills:** `Power BI` `Power Query` `DAX` `Data Modeling` `Marketing Analytics`
-
-**Project focus:**
-- Campaign performance analysis.
-- Audience and demographic analysis.
-- Budget and platform comparisons.
-- Interactive marketing dashboard.
-
-🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
-
-### 📞 Telecom Churn Analysis
-
-**Objective:** Explore telecom customer data to understand churn patterns and factors associated with customer retention.
-
-**Technical Skills:** `Power BI` `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `EDA`
-
-**Project focus:**
-- Customer churn analysis.
-- Contract and payment-method comparisons.
-- Customer segmentation.
-- Retention-related insights.
-
-🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
-
-### 🏥 Healthcare Stroke Data Analysis
-
-**Objective:** Explore healthcare data to identify patterns and relationships between demographic, lifestyle, and medical variables and stroke occurrence.
-
-**Technical Skills:** `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `EDA` `Statistical Analysis`
-
-**Project focus:**
-- Data cleaning and missing-value analysis.
-- Univariate and bivariate analysis.
-- Correlation analysis.
-- Exploration of age, BMI, glucose levels, and other recorded variables.
-
-🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
-
-### 🛒 Blinkit Business Dashboard Analysis
-
-**Objective:** Analyze Blinkit business data through sales, product categories, outlet performance, and business KPIs.
-
-**Technical Skills:** `Power BI` `Power Query` `DAX` `Data Modeling` `Data Visualization`
-
-**Project focus:**
-- Sales performance analysis.
-- Product category analysis.
-- Outlet-wise performance.
-- KPI monitoring and interactive reporting.
-
-🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+**Technologies:** `Python` `Pandas` `NumPy` `Scikit-learn` `Machine Learning` `Streamlit`
 
 ---
 
-## 🐍 2. Python & Web Scraping Projects
+### 🧠 Healthcare Stroke Data Analysis | Exploratory Data Analysis
 
-### 🍽️ EazyDiner Restaurant Analysis – Web Scraping
+Performed Exploratory Data Analysis on a healthcare stroke dataset to identify patterns and relationships between patient attributes and stroke occurrences.
 
-**Objective:** Collect restaurant information from EazyDiner and analyze restaurant trends and customer-facing attributes in the collected data.
+**Key Highlights:**
 
-**Technical Skills:** `Python` `BeautifulSoup` `Requests` `Pandas` `NumPy` `Matplotlib` `Seaborn`
+- Performed data cleaning and missing value treatment.
+- Identified and analyzed outliers in medical attributes.
+- Conducted univariate, bivariate, and multivariate analysis.
+- Explored relationships between age, BMI, glucose levels, and stroke.
+- Generated meaningful healthcare insights through visualizations.
 
-**Project focus:**
-- Restaurant data collection through web scraping.
-- Data cleaning and preparation.
-- Exploratory data analysis.
-- Analysis of available ratings, cuisines, prices, and locations.
-
-🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
-
-### 🌐 Streamlit Portfolio Project
-
-**Objective:** Build an interactive portfolio application to present projects, technical skills, and project information.
-
-**Technical Skills:** `Python` `Streamlit` `Application Development`
-
-🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+**Technologies:** `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
 
 ---
 
-## 📑 3. Microsoft Excel Projects
+### 🎬 IMDb Movie Analysis | Power BI
 
-### 🏦 Indian Bank Transaction Analysis
+Developed an interactive Power BI dashboard to explore movie industry performance and discover insights from movie-related data.
 
-**Objective:** Analyze banking transaction data to understand transaction patterns, financial trends, and key performance indicators.
+**Key Highlights:**
 
-**Technical Skills:** `Microsoft Excel` `Data Cleaning` `Excel Formulas` `Pivot Tables` `Data Visualization`
+- Analyzed movie revenue and genre performance.
+- Explored movie ratings and runtime distribution.
+- Created interactive dashboards and visual reports.
+- Used DAX measures and Power Query for data transformation.
 
-**Project focus:**
-- Transaction data analysis.
-- Transaction category analysis.
-- Financial trend analysis.
-- Summary reporting and KPI analysis.
-
-🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+**Technologies:** `Power BI` `Power Query` `DAX` `Excel`
 
 ---
 
-## 🗄️ 4. SQL Projects
+### 🍽 EazyDiner Restaurant Analysis | Web Scraping & EDA
 
-### 🏥 Hospital Operations Analysis
+Collected and analyzed restaurant information using web scraping and Python-based data analysis.
 
-**Objective:** Analyze hospital operational data using SQL to explore patient activity and operational trends.
+**Key Highlights:**
 
-**Technical Skills:** `SQL` `MySQL` `Joins` `Aggregate Functions` `GROUP BY` `Subqueries`
+- Extracted restaurant information using BeautifulSoup.
+- Analyzed restaurant ratings and cuisine categories.
+- Explored pricing patterns and customer preferences.
+- Created visualizations to identify restaurant trends.
 
-**Project focus:**
-- Hospital operations analysis.
-- Patient-related data analysis.
-- Data aggregation and filtering.
-- Business-oriented SQL queries.
-
-🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+**Technologies:** `Python` `BeautifulSoup` `Pandas` `Matplotlib`
 
 ---
 
-## 🛒 5. End-to-End Data Analytics Project
+### 📱 QR Code Generator | Python
 
-### FreshCart – Grocery Order Data Cleaning & Business Analysis
+Developed a Python application to generate QR codes from URLs and text inputs.
 
-**Objective:** Transform raw grocery order data into an analysis-ready dataset and generate business insights using Python, SQL, and Excel.
+**Key Highlights:**
 
-**Technical Skills:** `Python` `Pandas` `NumPy` `SQL` `Excel` `Matplotlib` `Seaborn`
+- Generated QR codes dynamically.
+- Converted URLs and text into scannable QR codes.
+- Used Python libraries for QR code generation.
 
-**Project focus:**
-- Audited 2,657 raw order records.
-- Cleaned and standardized the dataset.
-- Removed duplicate records and handled missing values.
-- Merged order data with product master data.
-- Calculated revenue, profit, and profit margin.
-- Analyzed category-wise profitability.
-- Evaluated monthly revenue and city-wise cancellations.
-
-**Key Results**
-
-| Metric | Result |
-|---|---:|
-| Raw Records | 2,657 |
-| Cleaned Records | 2,577 |
-| Delivered Orders | 2,260 |
-| Revenue | ₹8,09,220.15 |
-| Profit | ₹1,03,087.15 |
-| Profit Margin | 12.74% |
-| Cancellation Rate | 9.27% |
-
-🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+**Technologies:** `Python` `qrcode`
 
 ---
 
-## 📈 GitHub Statistics
+## 📜 Certifications & Achievements
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Monesh242004&show_icons=true&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Monesh242004&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Monesh242004&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 🎯 Currently Learning
-
-- Advanced Python for Data Analytics
-- Advanced SQL and Query Optimization
-- Power BI Dashboard Development
-- DAX and Data Modeling
-- Business Intelligence
-- Exploratory Data Analysis
-- Data Storytelling
-- Statistical Analysis
+- Exploratory Data Analysis Certification – Innomatics Research Labs
+- Power BI Certification
+- Python Programming
+- Introduction to Quantum Computing – NPTEL
+- NationBuilding Case Study Competition – Quiz
+- NationBuilding Case Study Competition – Presentation
 
 ---
 
-## 🚀 Career Goals
+## 📊 GitHub Statistics
 
-- Build real-world Data Analytics projects.
-- Develop advanced Power BI dashboards.
-- Strengthen Python and SQL expertise.
-- Improve business analysis and problem-solving skills.
-- Convert business requirements into actionable data insights.
-- Grow as a Data Analyst and Business Intelligence professional.
+<div align="center">
 
----
+<img src="https://github-readme-stats.vercel.app/api?username=Monesh242004&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
 
-## 🤝 Let's Connect!
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Monesh242004&theme=tokyonight&hide_border=true" width="48%" />
 
-I'm always interested in connecting with fellow data enthusiasts, professionals, and recruiters.
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Monesh242004&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github)](https://github.com/Monesh242004)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/monesh-chaudhari-4a9732377/)
+</div>
 
 ---
 
-### ⭐ Thanks for Visiting My Profile!
+## 🌱 Currently Learning
 
-**Turning Data into Insights | Building Dashboards | Solving Business Problems**
+- Advanced Machine Learning
+- Deep Learning Fundamentals
+- Advanced SQL and Database Management
+- Statistics for Data Science
+- Feature Engineering
+- Model Optimization and Evaluation
+- ETL and Data Engineering Fundamentals
+- Generative AI
 
-If you like my work, feel free to explore my repositories and give them a ⭐!
-'''
-path = Path("/mnt/data/README.md")
-path.write_text(readme, encoding="utf-8")
-print(f"Created {path} ({path.stat().st_size} bytes)")
+---
+
+## 📫 Connect With Me
+
+- 📧 **Email:** monesh2004chaudhari@gmail.com
+- 💼 **LinkedIn:** [Monesh Chaudhari](https://www.linkedin.com/in/monesh-chaudhari-4a9732377/)
+- 🐙 **GitHub:** [My GitHub Profile](https://github.com/Monesh242004)
+- 🌐 **Portfolio:** [My Portfolio](YOUR_PORTFOLIO_URL)
+
+---
+
+## 💡 My Philosophy
+
+> "Without data, you're just another person with an opinion."
