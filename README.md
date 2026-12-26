@@ -11,8 +11,14 @@
 </div>
 
 
-[![GitHub](https://img.shields.io/badge/GitHub-Monesh242004-181717?style=for-the-badge&logo=github)](https://github.com/Monesh242004)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/monesh-chaudhari-4a9732377/)
+<p align="center">
+  <a href="https://github.com/Monesh242004">
+    <img src="https://img.shields.io/badge/GitHub-Monesh242004-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/monesh-chaudhari-4a9732377/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+</p>
 ---
 
 ## 🚀 About Me
