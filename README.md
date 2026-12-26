@@ -1,36 +1,28 @@
-# 👋 Hi, I'm Monesh Chaudhari
+from pathlib import Path
 
-\<h3 align="center">
-&#x20; Aspiring Data Analyst | Python | SQL | Excel | Power BI
-\</h3>
+readme = r'''# 👋 Hi, I'm Monesh Chaudhari
 
-\<p align="center">
-&#x20; Passionate about transforming raw data into meaningful business insights through data analysis, visualization, and problem-solving.
-\</p>
+### 📊 Aspiring Data Analyst | Power BI Developer | Python | SQL | Excel
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Monesh242004](https://github.com/Monesh242004)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Monesh242004-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Monesh242004-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/https://www.linkedin.com/in/monesh-chaudhari-4a9732377/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-\</p>
+I am passionate about transforming raw data into meaningful business insights through data analytics, visualization, and problem-solving. I enjoy working with datasets, building interactive dashboards, and discovering insights that support data-driven business decisions.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Monesh242004-181717?style=for-the-badge&logo=github)](https://github.com/Monesh242004)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/monesh-chaudhari-4a9732377/)
 
 ---
 
 ## 👨‍💻 About Me
 
 - 🎓 Computer Science and Engineering graduate.
-- 📊 Aspiring Data Analyst interested in Data Analytics and Business Intelligence.
-- 🐍 Hands-on experience with Python, Pandas, NumPy, and data visualization.
-- 🗄️ Practicing SQL for data extraction, transformation, and business analysis.
-- 📈 Working with Microsoft Excel for data cleaning, KPI analysis, and reporting.
-- 📊 Exploring Power BI and interactive dashboard development.
-- 🔍 Interested in Exploratory Data Analysis (EDA), statistical analysis, and data-driven decision-making.
+- 📊 Aspiring Data Analyst interested in Business Intelligence and Data Visualization.
+- 🐍 Working with Python, Pandas, NumPy, and data analysis libraries.
+- 📈 Building interactive dashboards using Power BI.
+- 🗄️ Practicing SQL for data querying, manipulation, and business analysis.
+- 📑 Using Microsoft Excel for data cleaning, analysis, and reporting.
+- 🌐 Exploring Web Scraping and Streamlit application development.
 - 🚀 Building practical projects to strengthen my analytical and technical skills.
 
-My goal is to transform complex datasets into actionable insights that help businesses make better decisions.
+💡 My goal is to convert complex datasets into actionable insights and help businesses make better decisions.
 
 ---
 
@@ -38,150 +30,273 @@ My goal is to transform complex datasets into actionable insights that help busi
 
 ### 🐍 Programming & Data Analysis
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-### 📊 Data Visualization & Business Intelligence
+### 📊 Business Intelligence & Data Visualization
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />
-\</p>
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
-### 🗄️ Databases & Querying
+### 🗄️ Database & Querying
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-\</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### 🌐 Web Scraping & Application Development
+
+![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4B8BBE?style=for-the-badge)
+![Requests](https://img.shields.io/badge/Requests-2CA5E0?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ### 💻 Development Tools
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
-\</p>
+![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ### 📚 Core Concepts
 
 - Data Cleaning & Preprocessing
 - Exploratory Data Analysis (EDA)
 - Data Transformation
+- Data Modeling
+- DAX & KPI Development
 - SQL Joins & Aggregations
-- KPI Development
-- Business Analysis
+- Business Intelligence
 - Statistical Analysis
 - Data Visualization
-- Data Validation
+- Web Scraping
+- Business Reporting
 
 ---
 
-## 📂 Projects Portfolio
+# 🚀 My Projects Portfolio
 
-### 📊 Data Science & Data Analytics
+Projects across Power BI, Python, SQL, Excel, Web Scraping, and Streamlit.
 
-### 1. 🛒 FreshCart – Grocery Order Data Cleaning & Business Analysis
+## 📊 1. Power BI Projects
 
-**Project Overview:**
+### 🎬 IMDb Movie Analysis
 
-Analyzed grocery order data to clean raw datasets, calculate business metrics, evaluate product profitability, and identify operational trends.
+**Objective:** Analyze movie-related data and explore revenue, genre, and movie performance through an interactive dashboard.
 
-**Tech Stack:**
+**Technical Skills:** `Power BI` `Power Query` `DAX` `Data Modeling` `KPI Development` `Data Visualization`
 
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `MySQL` `Excel` `Jupyter Notebook`
+**Project focus:**
+- Movie and genre performance analysis.
+- Revenue and other available business metrics.
+- Interactive filters and KPI monitoring.
 
-**Technical Implementation:**
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
 
-- Performed data auditing on 2,657 raw order records and identified missing values, duplicate records, and inconsistent data formats.
-- Cleaned and transformed the dataset by removing duplicates, handling missing quantities, standardizing city names, product categories, payment modes, and date formats.
-- Merged order data with the product master using product names to incorporate cost price information.
-- Engineered business metrics including Gross Sales, Revenue, Profit, and Profit Margin using Python.
-- Developed SQL queries using JOINs, GROUP BY, aggregate functions, CASE statements, and subqueries to analyze business performance.
-- Created visualizations using Matplotlib and Seaborn to understand monthly revenue trends, category profitability, and city-wise cancellation rates.
-- Developed an Excel analysis workbook containing cleaned data, KPI summaries, monthly summaries, category analysis, and city cancellation analysis.
+### 📱 Meta Ad Performance Dashboard
 
-**Key Results:**
+**Objective:** Analyze Meta advertising campaign performance, audience information, budgets, and platform results.
 
-| Business Metric       |       Result |
-| --------------------- | -----------: |
-| Raw Order Records     |        2,657 |
-| Final Cleaned Records |        2,577 |
-| Delivered Orders      |        2,260 |
-| Total Revenue         | ₹8,09,220.15 |
-| Total Profit          | ₹1,03,087.15 |
-| Profit Margin         |       12.74% |
-| Cancellation Rate     |        9.27% |
+**Technical Skills:** `Power BI` `Power Query` `DAX` `Data Modeling` `Marketing Analytics`
 
-**Business Insights:**
+**Project focus:**
+- Campaign performance analysis.
+- Audience and demographic analysis.
+- Budget and platform comparisons.
+- Interactive marketing dashboard.
 
-- November generated the highest monthly revenue of ₹90,820.20.
-- Bakery achieved the highest profit margin of 24.94%.
-- Staples contributed the highest revenue of ₹3,35,181.85.
-- Kolkata recorded the highest cancellation rate of 21.05%.
-- UPI was the most frequently used payment mode, with 1,585 orders.
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
 
-**Project Deliverables:**
+### 📞 Telecom Churn Analysis
 
-- Python Jupyter Notebook
-- Cleaned and Analysis-Ready CSV Files
-- SQL Business Analysis Queries
-- Excel Analysis Workbook
-- Business Visualization Charts
-- Project Process Report
+**Objective:** Explore telecom customer data to understand churn patterns and factors associated with customer retention.
 
-📁 **Repository:** [Add your FreshCart project repository URL here]
+**Technical Skills:** `Power BI` `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `EDA`
+
+**Project focus:**
+- Customer churn analysis.
+- Contract and payment-method comparisons.
+- Customer segmentation.
+- Retention-related insights.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+
+### 🏥 Healthcare Stroke Data Analysis
+
+**Objective:** Explore healthcare data to identify patterns and relationships between demographic, lifestyle, and medical variables and stroke occurrence.
+
+**Technical Skills:** `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `EDA` `Statistical Analysis`
+
+**Project focus:**
+- Data cleaning and missing-value analysis.
+- Univariate and bivariate analysis.
+- Correlation analysis.
+- Exploration of age, BMI, glucose levels, and other recorded variables.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+
+### 🛒 Blinkit Business Dashboard Analysis
+
+**Objective:** Analyze Blinkit business data through sales, product categories, outlet performance, and business KPIs.
+
+**Technical Skills:** `Power BI` `Power Query` `DAX` `Data Modeling` `Data Visualization`
+
+**Project focus:**
+- Sales performance analysis.
+- Product category analysis.
+- Outlet-wise performance.
+- KPI monitoring and interactive reporting.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+
+---
+
+## 🐍 2. Python & Web Scraping Projects
+
+### 🍽️ EazyDiner Restaurant Analysis – Web Scraping
+
+**Objective:** Collect restaurant information from EazyDiner and analyze restaurant trends and customer-facing attributes in the collected data.
+
+**Technical Skills:** `Python` `BeautifulSoup` `Requests` `Pandas` `NumPy` `Matplotlib` `Seaborn`
+
+**Project focus:**
+- Restaurant data collection through web scraping.
+- Data cleaning and preparation.
+- Exploratory data analysis.
+- Analysis of available ratings, cuisines, prices, and locations.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+
+### 🌐 Streamlit Portfolio Project
+
+**Objective:** Build an interactive portfolio application to present projects, technical skills, and project information.
+
+**Technical Skills:** `Python` `Streamlit` `Application Development`
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+
+---
+
+## 📑 3. Microsoft Excel Projects
+
+### 🏦 Indian Bank Transaction Analysis
+
+**Objective:** Analyze banking transaction data to understand transaction patterns, financial trends, and key performance indicators.
+
+**Technical Skills:** `Microsoft Excel` `Data Cleaning` `Excel Formulas` `Pivot Tables` `Data Visualization`
+
+**Project focus:**
+- Transaction data analysis.
+- Transaction category analysis.
+- Financial trend analysis.
+- Summary reporting and KPI analysis.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+
+---
+
+## 🗄️ 4. SQL Projects
+
+### 🏥 Hospital Operations Analysis
+
+**Objective:** Analyze hospital operational data using SQL to explore patient activity and operational trends.
+
+**Technical Skills:** `SQL` `MySQL` `Joins` `Aggregate Functions` `GROUP BY` `Subqueries`
+
+**Project focus:**
+- Hospital operations analysis.
+- Patient-related data analysis.
+- Data aggregation and filtering.
+- Business-oriented SQL queries.
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
+
+---
+
+## 🛒 5. End-to-End Data Analytics Project
+
+### FreshCart – Grocery Order Data Cleaning & Business Analysis
+
+**Objective:** Transform raw grocery order data into an analysis-ready dataset and generate business insights using Python, SQL, and Excel.
+
+**Technical Skills:** `Python` `Pandas` `NumPy` `SQL` `Excel` `Matplotlib` `Seaborn`
+
+**Project focus:**
+- Audited 2,657 raw order records.
+- Cleaned and standardized the dataset.
+- Removed duplicate records and handled missing values.
+- Merged order data with product master data.
+- Calculated revenue, profit, and profit margin.
+- Analyzed category-wise profitability.
+- Evaluated monthly revenue and city-wise cancellations.
+
+**Key Results**
+
+| Metric | Result |
+|---|---:|
+| Raw Records | 2,657 |
+| Cleaned Records | 2,577 |
+| Delivered Orders | 2,260 |
+| Revenue | ₹8,09,220.15 |
+| Profit | ₹1,03,087.15 |
+| Profit Margin | 12.74% |
+| Cancellation Rate | 9.27% |
+
+🔗 [Explore my GitHub repositories](https://github.com/Monesh242004?tab=repositories)
 
 ---
 
 ## 📈 GitHub Statistics
 
-\<p align="center">   \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=Monesh242004&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Monesh242004\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img width="48%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Monesh242004&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Monesh242004\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Monesh242004&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img width="60%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Monesh242004&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Monesh242004\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=Monesh242004&theme=tokyonight&hide_border=true)
 
----
-
-## 🎯 Current Learning & Focus Areas
-
-- Strengthening Python programming for data analytics.
-- Practicing advanced SQL queries and database management.
-- Improving Exploratory Data Analysis and statistical techniques.
-- Developing interactive dashboards using Power BI.
-- Learning DAX and data modeling.
-- Improving data storytelling and business reporting.
-- Building end-to-end data analytics projects.
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Monesh242004&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-## 🚀 Professional Goals
+## 🎯 Currently Learning
 
-- Build real-world Data Analytics and Business Intelligence projects.
-- Strengthen practical knowledge of Python, SQL, Excel, and Power BI.
-- Develop expertise in data cleaning, visualization, and reporting.
-- Learn to convert business problems into data-driven solutions.
-- Start my professional journey as a Data Analyst.
-
----
-
-## 🤝 Connect With Me
-
-\<p>   \<a href="[https://github.com/Monesh242004](https://github.com/Monesh242004)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
-
-📧 Email: [Add your professional email address]
+- Advanced Python for Data Analytics
+- Advanced SQL and Query Optimization
+- Power BI Dashboard Development
+- DAX and Data Modeling
+- Business Intelligence
+- Exploratory Data Analysis
+- Data Storytelling
+- Statistical Analysis
 
 ---
 
-\<p align="center">
-&#x20; \<b>Turning Data into Insights | Learning Every Day | Building Real-World Solutions\</b>
-\</p>
+## 🚀 Career Goals
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile! Feel free to explore my projects and repositories.
-\</p>
+- Build real-world Data Analytics projects.
+- Develop advanced Power BI dashboards.
+- Strengthen Python and SQL expertise.
+- Improve business analysis and problem-solving skills.
+- Convert business requirements into actionable data insights.
+- Grow as a Data Analyst and Business Intelligence professional.
+
+---
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with fellow data enthusiasts, professionals, and recruiters.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github)](https://github.com/Monesh242004)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/monesh-chaudhari-4a9732377/)
+
+---
+
+### ⭐ Thanks for Visiting My Profile!
+
+**Turning Data into Insights | Building Dashboards | Solving Business Problems**
+
+If you like my work, feel free to explore my repositories and give them a ⭐!
+'''
+path = Path("/mnt/data/README.md")
+path.write_text(readme, encoding="utf-8")
+print(f"Created {path} ({path.stat().st_size} bytes)")
