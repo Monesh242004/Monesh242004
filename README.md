@@ -77,28 +77,13 @@ I enjoy analyzing real-world datasets, building interactive dashboards, applying
 
 ---
 
-## 🧠 Machine Learning Concepts
-
-I am developing practical knowledge of the following Machine Learning concepts:
-
-- Supervised and Unsupervised Learning
-- Regression and Classification
-- Linear Regression
-- Logistic Regression
-- Decision Trees
-- Random Forest
-- Gradient Boosting
-- K-Nearest Neighbors (KNN)
-- Support Vector Machines (SVM)
-- Feature Engineering and Feature Selection
-- Data Preprocessing and Encoding
-- Train-Test Split and Cross-Validation
-- Hyperparameter Tuning
-- Model Evaluation and Performance Metrics
-- Overfitting and Underfitting
-- Bias-Variance Tradeoff
-- Clustering Techniques
-- Model Deployment using Streamlit
+## 🎯 What I Do
+| Focus Area | Practical Experience |
+| :--- | :--- |
+| **Data Cleaning & EDA** | Auditing raw data, handling missing values, univariate & bivariate analysis |
+| **Business Intelligence** | Interactive Power BI dashboards, DAX, Power Query, and KPI tracking |
+| **SQL & Databases** | Joins, subqueries, aggregations, and business-oriented reporting |
+| **Applied ML & Apps** | Regression/classification modeling, hyperparameter tuning, and Streamlit deployment |
 
 ---
 
