@@ -42,10 +42,10 @@ I enjoy analyzing real-world datasets, building interactive dashboards, applying
 
 ![PYTHON](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![REQUESTS](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![PLOTLY](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MATPLOTLIB](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![SEABORN](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![REQUESTS](https://img.shields.io/badge/Requests-2CA5E0?style=for-the-badge&logo=python&logoColor=white)
+![PLOTLY](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![MATPLOTLIB](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![SEABORN](https://img.shields.io/badge/Seaborn-4B8BBE?style=for-the-badge)
 
 ### 📊 Data Analysis & Manipulation
 
